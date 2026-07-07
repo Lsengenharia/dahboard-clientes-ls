@@ -1,0 +1,107 @@
+:root {
+    --primary-color: #2291F2;
+    --secondary-color: #3DADF2;
+    --accent1-color: #41C0F2;
+    --accent2-color: #8DE8F2;
+    --dark-color: #0D0D0D;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Sidebar Styling */
+#sidebar-wrapper {
+    min-height: 100vh;
+    width: 250px;
+    transition: margin 0.25s ease-out;
+    position: fixed;
+    z-index: 1000;
+}
+.logo img{
+    width: 80%;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+#page-content-wrapper {
+    margin-left: 250px;
+    min-width: 0;
+    width: 100%;
+}
+
+.primary-color { color: var(--primary-color); }
+.border-primary { border-color: var(--primary-color) !important; }
+.border-secondary-custom { border-color: var(--secondary-color) !important; }
+.border-accent1 { border-color: var(--accent1-color) !important; }
+.border-accent2 { border-color: var(--accent2-color) !important; }
+.bg-primary { background-color: var(--primary-color) !important; }
+
+.active-nav {
+    background-color: var(--primary-color) !important;
+    border-radius: 8px;
+    margin: 0 10px;
+}
+
+.list-group-item {
+    border: none;
+    padding: 12px 20px;
+    margin: 5px 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--secondary-color);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
+
+/* Section Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Badges */
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-ativo { background-color: #e8f5e9; color: #2e7d32; }
+.status-inativo { background-color: #ffebee; color: #c62828; }
+
+@media (max-width: 768px) {
+    #sidebar-wrapper {
+        margin-left: -250px;
+    }
+    .loo img{
+        width: 50%;
+    }
+    #page-content-wrapper {
+        margin-left: 0;
+    }
+}
